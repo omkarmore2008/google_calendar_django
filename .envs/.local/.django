@@ -1,0 +1,8 @@
+# General
+# ------------------------------------------------------------------------------
+USE_DOCKER=yes
+IPYTHONDIR=/app/.ipython
+
+# Google
+SCOPES=["https://www.googleapis.com/auth/calendar"]
+GCP_CONFIG={}
